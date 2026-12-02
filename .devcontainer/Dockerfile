@@ -1,6 +1,6 @@
-# syntax=docker/dockerfile:1.0-experimental
+# syntax=docker/dockerfile:1.0-experimental@sha256:cbd6491240cc8894d25e366ba83da19df1187f975dc3a5c2f88ce888ca696174
 # The syntax=docker/dockerfile:1.0-experimental is to allow ssh forwarding to clone private repositories
-FROM ubuntu:24.04
+FROM ubuntu:24.04@sha256:562111b88caa79c71391c0c4d3c2114a7d5c35915c20561fd893cb1e07929e6b
 
 LABEL authors="Lichens-CPP contributors"
 
